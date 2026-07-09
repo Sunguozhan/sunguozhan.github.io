@@ -1,8 +1,7 @@
 title: HDR & Edge AI
-author: Your Name
+author: sunguozhan
 description: >-
-  显示算法、HDR色调映射、端侧AI部署的技术笔记。
-  专注把论文里的公式变成能跑的代码。
+  整理、记录个人认识。
 theme: minima
 lang: zh-CN
 show_excerpts: true
